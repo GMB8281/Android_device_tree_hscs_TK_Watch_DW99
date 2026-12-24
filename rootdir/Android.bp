@@ -14,7 +14,7 @@ sh_binary {
 // Init configuration files
 // fstab
 prebuilt_etc {
-    name: "fstab.sl8541e_1h10:Zone.Identifier",
-    src: "etc/fstab.sl8541e_1h10:Zone.Identifier",
+    name: "fstab.sl8541e_1h10",
+    src: "etc/fstab.sl8541e_1h10",
     vendor: true,
 }

@@ -9,9 +9,9 @@ PRODUCT_SHIPPING_API_LEVEL := 26
 
 # Health
 PRODUCT_PACKAGES += \
-    android.hardware.health@2.1-impl \
-    android.hardware.health@2.1-impl.recovery \
-    android.hardware.health@2.1-service
+	android.hardware.health@2.1-impl \
+	android.hardware.health@2.1-impl.recovery \
+	android.hardware.health@2.1-service
 
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
@@ -24,7 +24,7 @@ PRODUCT_PACKAGES += \
     zram.sh \
 
 PRODUCT_PACKAGES += \
-    fstab.sl8541e_1h10:Zone.Identifier \
+    fstab.sl8541e_1h10 \
     init.rc \
     init.recovery.sl8541e_1h10.rc \
     ueventd.rc \
@@ -36,3 +36,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/s10/sl8541e_1h10/sl8541e_1h10-vendor.mk)
+
+# Host utility for generating the Spreadtrum DT image
+PRODUCT_HOST_PACKAGES += \
+    dtbToolSprd
