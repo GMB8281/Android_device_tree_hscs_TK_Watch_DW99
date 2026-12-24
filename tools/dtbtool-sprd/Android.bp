@@ -1,0 +1,14 @@
+// Copyright (C) 2026 DW99 Project
+// SPDX-License-Identifier: BSD-3-Clause
+
+cc_binary_host {
+    name: "dtbToolSprd",
+    srcs: [
+        "dtbtool.c",
+    ],
+    cflags: [
+        "-O2",
+        "-Wall",
+        "-Wextra",
+    ],
+}

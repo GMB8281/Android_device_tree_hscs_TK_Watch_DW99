@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Sobras de compilação manual das ferramentas host
+*.o
+tools/dtbtool-sprd/dtbToolSprd
+tools/dtbtool-sprd/dtbtool
+
+# Lixo de editor / sistema
+*~
+*.swp
+.DS_Store
+*:Zone.Identifier
